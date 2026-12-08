@@ -33,7 +33,7 @@
 
 <section class="doc" id="en" lang="en">
 <h1>Alergia Privacy Policy</h1>
-<p class="meta">Last updated: 20 November 2026 · <a href="#tr">Türkçe</a></p>
+<p class="meta">Last updated: 9 December 2026 · <a href="#tr">Türkçe</a></p>
 
 <h2>1. Who we are</h2>
 <p>Alergia is a free iPhone app that helps people with allergies check scanned packaged foods, see a daily pollen and weather risk level, and ask an AI assistant allergy questions. It is published by Ayşe Beyza Gür, an individual developer in Türkiye ("we", "us"). Contact: <a href="mailto:info.alergiaapp@gmail.com">info.alergiaapp@gmail.com</a>.</p>
@@ -56,7 +56,7 @@
 <tr><th>Service</th><th>What it receives</th><th>When</th></tr>
 <tr><td>Open Food Facts</td><td>The barcode you scan. Product images are also loaded from its servers.</td><td>When you scan a product or open a product with a picture</td></tr>
 <tr><td>Open-Meteo</td><td>Your approximate location, rounded to one decimal (about 11 km)</td><td>When Home loads the pollen and weather card, and when the app plans a pollen alert</td></tr>
-<tr><td>Cloudflare (our relay for the assistant)</td><td>Your chat messages, the recent conversation, your saved allergen names, the app language, product details if you ask about a scan, the random install ID, and your IP address. The relay passes the chat on to Groq and does not store your messages. To apply a daily message limit it keeps only scrambled (hashed) values of the install ID and the IP address, with a message count, until the end of the day (UTC).</td><td>Only when you use the Allergy Assistant</td></tr>
+<tr><td>Cloudflare (our relay for the assistant)</td><td>Your chat messages, the recent conversation, your saved allergen names, the app language, product details if you ask about a scan, the random install ID, and your IP address. The relay passes the chat on to Groq and does not store your messages. To apply a daily message limit it keeps only scrambled (hashed) values of the install ID and the IP address, with a message count. The values are scrambled with a secret key that only the relay knows. Values from earlier days are deleted with the first request after midnight (UTC).</td><td>Only when you use the Allergy Assistant</td></tr>
 <tr><td>Groq</td><td>The same chat messages, conversation, allergen names, app language and product details, received from our relay and not from your phone, so Groq does not see your IP address</td><td>Only when you use the Allergy Assistant</td></tr>
 <tr><td>Apple</td><td>Your location, to look up the city name (iOS location services)</td><td>When Home shows your city</td></tr>
 </table>
@@ -98,7 +98,7 @@
 
 <section class="doc" id="tr" lang="tr">
 <h1>Alergia Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 20 Kasım 2026 · <a href="#en">English</a></p>
+<p class="meta">Son güncelleme: 9 Aralık 2026 · <a href="#en">English</a></p>
 
 <h2>1. Biz kimiz</h2>
 <p>Alergia; alerjisi olan kişilerin taranan paketli gıdaları kontrol etmesine, günlük polen ve hava riski düzeyini görmesine ve bir yapay zekâ asistanına alerji soruları sormasına yardım eden ücretsiz bir iPhone uygulamasıdır. Uygulamayı Türkiye'de yaşayan bireysel geliştirici Ayşe Beyza Gür ("biz") yayımlamaktadır. İletişim: <a href="mailto:info.alergiaapp@gmail.com">info.alergiaapp@gmail.com</a>.</p>
@@ -121,7 +121,7 @@
 <tr><th>Servis</th><th>Aldığı veri</th><th>Ne zaman</th></tr>
 <tr><td>Open Food Facts</td><td>Taradığınız barkod. Ürün görselleri de bu servisin sunucularından yüklenir.</td><td>Bir ürünü taradığınızda veya görselli bir ürünü açtığınızda</td></tr>
 <tr><td>Open-Meteo</td><td>Yaklaşık konumunuz; bir ondalığa yuvarlanır (yaklaşık 11 km)</td><td>Ana sayfa polen ve hava kartını yüklediğinde ve uygulama bir polen uyarısı planladığında</td></tr>
-<tr><td>Cloudflare (asistan için aktarım servisimiz)</td><td>Sohbet mesajlarınız, yakın zamanlı konuşma, kayıtlı alerjen adlarınız, uygulama dili, bir taramayı sorarsanız ürün bilgileri, rastgele kurulum kimliği ve IP adresiniz. Aktarım servisi sohbeti Groq'a iletir ve mesajlarınızı saklamaz. Günlük mesaj sınırını uygulamak için kurulum kimliğinin ve IP adresinin yalnızca karıştırılmış (özetlenmiş, "hash") değerlerini, bir mesaj sayısıyla birlikte, günün sonuna (UTC) kadar tutar.</td><td>Yalnızca Alerji Asistanı'nı kullandığınızda</td></tr>
+<tr><td>Cloudflare (asistan için aktarım servisimiz)</td><td>Sohbet mesajlarınız, yakın zamanlı konuşma, kayıtlı alerjen adlarınız, uygulama dili, bir taramayı sorarsanız ürün bilgileri, rastgele kurulum kimliği ve IP adresiniz. Aktarım servisi sohbeti Groq'a iletir ve mesajlarınızı saklamaz. Günlük mesaj sınırını uygulamak için kurulum kimliğinin ve IP adresinin yalnızca karıştırılmış (özetlenmiş, "hash") değerlerini, bir mesaj sayısıyla birlikte tutar. Değerler yalnızca aktarım servisinin bildiği gizli bir anahtarla karıştırılır. Önceki günlere ait değerler, gece yarısından (UTC) sonraki ilk istekle silinir.</td><td>Yalnızca Alerji Asistanı'nı kullandığınızda</td></tr>
 <tr><td>Groq</td><td>Aynı sohbet mesajları, konuşma, alerjen adları, uygulama dili ve ürün bilgileri; telefonunuzdan değil aktarım servisimizden alınır, bu yüzden Groq IP adresinizi görmez</td><td>Yalnızca Alerji Asistanı'nı kullandığınızda</td></tr>
 <tr><td>Apple</td><td>Şehir adını bulmak için konumunuz (iOS konum servisleri)</td><td>Ana sayfa şehrinizi gösterdiğinde</td></tr>
 </table>
